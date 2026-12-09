@@ -76,6 +76,7 @@ type ScanResult = {
   total: number;
   seuil: number;
   valeur: string;
+  rewards_added?: number;
 };
 
 function ScanCounterPage() {
@@ -213,6 +214,13 @@ function ScanCounterPage() {
                 : place.nom_commerce + " vous remercie. À très vite !"}
             </p>
           </div>
+          {(result.rewards_added ?? 0) > 0 && (
+            <div className="rounded-2xl bg-primary/15 p-4 text-sm">
+              <p className="font-bold">Récompense attribuée automatiquement 🎉</p>
+              <p>{result.valeur} — présentez votre carte en caisse.</p>
+              <p className="mt-1">Votre nouveau solde : {result.total} point{result.total > 1 ? "s" : ""}.</p>
+            </div>
+          )}
           <div className="flex justify-center">
             <LoyaltyCardPreview
               nomCommerce={place.nom_commerce}

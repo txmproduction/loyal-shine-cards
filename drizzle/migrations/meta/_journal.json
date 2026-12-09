@@ -36,6 +36,20 @@
       "when": 1796841384498,
       "tag": "0004_scan_client_public_deduit_recompenses",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796842178400,
+      "tag": "0005_automatic_passage_rewards",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796842214933,
+      "tag": "0006_scan_report_automatic_rewards",
+      "breakpoints": true
     }
   ]
 }

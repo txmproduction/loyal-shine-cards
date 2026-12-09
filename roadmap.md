@@ -1,5 +1,10 @@
 # Roadmap
 
+## Récompenses automatiques
+- [x] Passer le solde de Marco à 2 et actualiser sa carte.
+- [x] Attribuer automatiquement la récompense au palier des programmes par passages.
+- [x] Tester le dixième point, les dépassements et les scans répétés, sans laisser de client fictif.
+
 ## App iOS (Capacitor) — fait
 - [x] Build mobile statique -> dist/mobile (npm run build:mobile)
 - [x] Capacitor core/cli/ios + camera, push, barcode, haptics, share

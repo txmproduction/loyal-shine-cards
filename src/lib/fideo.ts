@@ -386,6 +386,7 @@ export function useAddPoint() {
     onSuccess: (_data, variables) => {
       if (demo) return;
       void qc.invalidateQueries({ queryKey: ["points"] });
+      void qc.invalidateQueries({ queryKey: ["rewards"] });
       syncWalletCard(variables.customer_id);
     },
   });
