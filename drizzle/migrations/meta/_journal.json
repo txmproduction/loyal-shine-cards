@@ -29,6 +29,13 @@
       "when": 1795644357643,
       "tag": "0003_customers_employee_id",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796841384498,
+      "tag": "0004_scan_client_public_deduit_recompenses",
+      "breakpoints": true
     }
   ]
 }

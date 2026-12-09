@@ -19,21 +19,22 @@ export type Database = {
           created_at: string
           endpoint: string
           id: string
-          subscription: Json
+          subscription: NonNullable<Json>
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           endpoint: string
           id?: string
-          subscription: Json
+          subscription: NonNullable<Json>
           user_id?: string
         }
         Update: {
           created_at?: string
           endpoint?: string
           id?: string
-          subscription?: Json
+          subscription?: NonNullable<Json>
           user_id?: string
         }
         Relationships: []
@@ -48,6 +49,7 @@ export type Database = {
           serial_number: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device_library_identifier: string
@@ -83,6 +85,7 @@ export type Database = {
           share_token: string
           telephone: string | null
         }
+        ComputedFields: never
         Insert: {
           apple_wallet_pass_id?: string | null
           created_at?: string
@@ -138,6 +141,7 @@ export type Database = {
           role: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -179,6 +183,7 @@ export type Database = {
           scan_client_enabled: boolean
           scan_limite_24h: boolean
         }
+        ComputedFields: never
         Insert: {
           adresse?: string | null
           created_at?: string
@@ -216,7 +221,7 @@ export type Database = {
       loyalty_cards: {
         Row: {
           created_at: string
-          design: Json
+          design: NonNullable<Json>
           id: string
           merchant_id: string
           mode_recompense: string
@@ -224,9 +229,10 @@ export type Database = {
           nb_points_pour_recompense: number
           valeur_recompense: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
-          design?: Json
+          design?: NonNullable<Json>
           id?: string
           merchant_id: string
           mode_recompense?: string
@@ -236,7 +242,7 @@ export type Database = {
         }
         Update: {
           created_at?: string
-          design?: Json
+          design?: NonNullable<Json>
           id?: string
           merchant_id?: string
           mode_recompense?: string
@@ -277,6 +283,7 @@ export type Database = {
           trial_ends_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           access_status?: string
           adresse?: string | null
@@ -334,6 +341,7 @@ export type Database = {
           points_ajoutes: number
           type: string
         }
+        ComputedFields: never
         Insert: {
           customer_id: string
           date?: string
@@ -385,6 +393,7 @@ export type Database = {
           id: string
           valeur: string | null
         }
+        ComputedFields: never
         Insert: {
           customer_id: string
           date?: string
@@ -414,6 +423,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -433,9 +443,12 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      claim_demo_merchant: { Args: never; Returns: string }
-      current_employee_id: { Args: never; Returns: string }
-      employee_merchant_id: { Args: never; Returns: string }
+      claim_demo_merchant: { Args: Record<PropertyKey, never>; Returns: string }
+      current_employee_id: { Args: Record<PropertyKey, never>; Returns: string }
+      employee_merchant_id: {
+        Args: Record<PropertyKey, never>
+        Returns: string
+      }
       get_public_establishment: {
         Args: { _code: string }
         Returns: {
